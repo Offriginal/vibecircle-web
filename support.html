@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · VibeCircle</title>
+<meta name="description" content="VibeCircle support — get help with the app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0A0F;
+    --bg-elev: #161618;
+    --accent: #FA7289;
+    --accent2: #8C66FF;
+    --text: #FFFFFF;
+    --text-muted: rgba(255,255,255,0.72);
+    --text-faint: rgba(255,255,255,0.45);
+    --stroke: rgba(255,255,255,0.10);
+    --surface: rgba(255,255,255,0.04);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Red Hat Display', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background:
+      radial-gradient(circle at 10% 0%, rgba(250,114,137,0.10), transparent 40%),
+      radial-gradient(circle at 90% 100%, rgba(140,102,255,0.10), transparent 40%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+    font-size: 18px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-top: 8px;
+    box-shadow: 0 6px 24px rgba(250,114,137,0.35);
+  }
+  h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 40px 0 14px;
+  }
+  .faq {
+    display: grid;
+    gap: 12px;
+  }
+  details {
+    background: var(--surface);
+    border: 1px solid var(--stroke);
+    border-radius: 14px;
+    padding: 14px 18px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    float: right;
+    color: var(--accent);
+    font-weight: 900;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: "−"; }
+  details p {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  .footer {
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--stroke);
+    font-size: 13px;
+    color: var(--text-faint);
+  }
+  .footer a { color: var(--text-faint); }
+</style>
+</head>
+<body>
+<main>
+  <a href="./" class="brand">💗 VibeCircle</a>
+  <h1>Need a hand?</h1>
+  <p class="subtitle">We reply within 24h on weekdays.</p>
+
+  <a href="mailto:Giomingo@me.com?subject=VibeCircle%20support" class="cta">📧 Email us</a>
+
+  <h2>Common questions</h2>
+
+  <div class="faq">
+    <details>
+      <summary>How do I add a friend?</summary>
+      <p>Open the app and tap the <strong>+</strong> button at the top right. Share your 8-digit Vibe Code, or enter your friend's code. Both of you appear on each other's lock screen widgets immediately.</p>
+    </details>
+
+    <details>
+      <summary>I paid for Pro but features didn't unlock</summary>
+      <p>Tap Settings → Account → "Restore purchases". This pings the App Store and refreshes your subscription. If it still doesn't work, email us with your Apple ID receipt.</p>
+    </details>
+
+    <details>
+      <summary>What does "Mark as partner" do?</summary>
+      <p>It promotes one friend to your top hero card with the aurora pink/purple background and unlocks couple features: anniversary date with live countdown, couple photo, exact distance instead of bands, and shared music. When the other person also marks you back, you both get a celebration push notification.</p>
+    </details>
+
+    <details>
+      <summary>How does the buzz cooldown work?</summary>
+      <p>You can send 1 buzz per friend every 10 seconds — keeps things fun without spamming. After 10s the cooldown clears automatically. Different friends are independent.</p>
+    </details>
+
+    <details>
+      <summary>Why don't my friends see my Now Playing?</summary>
+      <p>Toggle Settings → Vibe → "Share Now Playing" and grant Apple Music permission when prompted. Your currently playing track will start broadcasting within ~30 seconds.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete my account?</summary>
+      <p>Settings → Danger Zone → Delete account. This permanently erases your profile, vibes, notes, and all buzzes within 30 days. Cannot be undone.</p>
+    </details>
+
+    <details>
+      <summary>How do I cancel Pro?</summary>
+      <p>iOS Settings → tap your name at the top → Subscriptions → VibeCircle Pro → Cancel. Access continues until the current period ends. No refunds for partial periods.</p>
+    </details>
+
+    <details>
+      <summary>I don't see the lock screen widgets</summary>
+      <p>Long-press your lock screen → Customize → Lock Screen → tap the row above the time → "+ Add Widgets" → scroll to VibeCircle and add the ones you want. iOS only shows widgets if you've added them yourself.</p>
+    </details>
+
+    <details>
+      <summary>Can I share VibeCircle Pro with my partner or bestie?</summary>
+      <p>Yes! After purchase, Settings → Account → "Share Pro with someone you love" lets you grant Pro to one friend at no extra cost. They get every Pro feature while your subscription is active.</p>
+    </details>
+  </div>
+
+  <h2>Still stuck?</h2>
+  <p>Email us at <a href="mailto:Giomingo@me.com">Giomingo@me.com</a> with your iOS version + a screenshot if relevant. We answer in English, español, italiano.</p>
+
+  <div class="footer">
+    <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Service</a> · <a href="mailto:Giomingo@me.com">Contact</a>
+  </div>
+</main>
+</body>
+</html>
