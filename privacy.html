@@ -108,7 +108,7 @@
 <main>
   <a href="./" class="brand">💗 VibeCircle</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: May 6, 2026</p>
+  <p class="updated">Last updated: July 24, 2026</p>
 
   <h2>Who we are</h2>
   <p>VibeCircle ("we", "our", "us") is operated by Giovanni Mingo. Contact: <a href="mailto:Giomingo@me.com">Giomingo@me.com</a>.</p>
@@ -120,6 +120,7 @@
     <li>Device battery level and charging state (if you enable Share Battery).</li>
     <li>Approximate location, used only to compute distance bands like "nearby" or "in town" (if you enable Share Distance). We never store your address.</li>
     <li>Apple Music currently-playing track + artist (only if you grant permission).</li>
+    <li>Daily step count and active calories from Apple Health (only if you enable Share Activity). We read daily totals only — never workouts, heart rate, or raw samples. They are shared only with the friends you choose, are never used for advertising, and are never sold.</li>
     <li>Firebase anonymous user ID and Firebase Cloud Messaging push token, used to send buzz notifications.</li>
     <li>Friends you connect with and which of them you mark as Partner (private to your view).</li>
     <li>Couple photo (Pro feature) — stored locally on your device only, never uploaded.</li>
@@ -128,13 +129,19 @@
   <h2>What we don't collect</h2>
   <ul>
     <li>We don't collect your real name, email, phone, address, or photo.</li>
-    <li>We don't collect health data, contacts, or microphone/camera access.</li>
-    <li>We don't sell or share your data with advertisers.</li>
-    <li>We don't track you across other apps.</li>
+    <li>We don't access your contacts, microphone, or camera.</li>
+    <li>We never sell your personal data.</li>
+  </ul>
+
+  <h2>Advertising &amp; analytics</h2>
+  <ul>
+    <li>We use the Meta (Facebook) SDK to measure how well our ads perform. It receives app events such as app open, onboarding completed, paywall viewed, trial started and purchase.</li>
+    <li>Only if you allow tracking when iOS asks, it also receives your device's Advertising Identifier (IDFA), and that data may be combined with Meta's data from other apps and websites for ad measurement and targeting. You can decline the prompt, or change it anytime in iOS Settings → Privacy &amp; Security → Tracking.</li>
+    <li>We also use RevenueCat to manage subscriptions and Firebase Crashlytics for crash diagnostics.</li>
   </ul>
 
   <h2>Where it's stored</h2>
-  <p>Data lives on Google Firebase (Firestore, Auth, Cloud Messaging) in EU multi-region (eur3). Push delivery uses Apple APNs.</p>
+  <p>Data lives on Google Firebase (Firestore, Auth, Cloud Messaging) in EU multi-region (eur3). Push delivery uses Apple APNs. We also share the limited data described above with Meta (advertising measurement), RevenueCat (subscription management) and Firebase Crashlytics (crash diagnostics).</p>
 
   <h2>How long</h2>
   <p>We keep your data while your account exists. When you delete your account from Settings → Delete account, we permanently erase your profile, vibes, notes, and all buzzes (sent + received) within 30 days, and immediately remove your UID from any friend's list.</p>
@@ -145,7 +152,7 @@
     <li>Access your data — email <a href="mailto:Giomingo@me.com">Giomingo@me.com</a> and we'll send a JSON export.</li>
     <li>Correct any data — most is editable in-app; the rest, email us.</li>
     <li>Delete your data — Settings → Delete account, instant.</li>
-    <li>Object/restrict processing — Settings → toggle off Share Battery / Distance / Notifications anytime.</li>
+    <li>Object/restrict processing — Settings → toggle off Share Battery / Distance / Activity / Notifications anytime, and turn off ad tracking in iOS Settings → Privacy &amp; Security → Tracking.</li>
     <li>File a complaint with the Spanish AEPD (<a href="https://aepd.es" target="_blank" rel="noopener">aepd.es</a>) or your local DPA.</li>
   </ul>
 
